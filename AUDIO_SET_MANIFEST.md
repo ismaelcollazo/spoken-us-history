@@ -1,11 +1,11 @@
 # Audio Set
 
-- Modules: 177
-- Print pages: 956 (print pages 1 to 956)
-- Parts joined into the modules: 5,171
-- Words: 534,159
-- Audio bytes in all: 3016647069
-- Audio length in all: 188535.61 seconds (52.37 hours)
+- Modules: 179
+- Print pages: 971 (print pages 1 to 971)
+- Parts joined into the modules: 5,240
+- Words: 541,481
+- Audio bytes in all: 3065608695
+- Audio length in all: 191595.66 seconds (53.22 hours)
 
 Two introduction modules (Chapters 13 and 30) begin on the same print page as the section that follows them; that shared page is counted once, in the section's page count, so those two introductions show a page count of zero in the list even though their opening page is named in their entry.
 
